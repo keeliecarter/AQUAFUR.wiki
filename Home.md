@@ -28,6 +28,7 @@ Our idea with the Aquafur was to create a product that would automatically refil
 4. Place the reservoir with the attached (and sealed) valve on a stand that is tall enough to fit the bowl under the spout. 
 5. Place the bowl under the spout and fill your reservoir.
 6. Connect the valve to the circuit via the white and red jumper cables. 
+
 ![](https://user-images.githubusercontent.com/83724898/117204999-06d65280-adbf-11eb-8bee-f6652c4eee71.png)
 
 > Circuitry 
