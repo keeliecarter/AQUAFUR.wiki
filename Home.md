@@ -1,5 +1,5 @@
 # AQUAFUR
-
+![](![image](https://user-images.githubusercontent.com/83724898/117202883-5c5d3000-adbc-11eb-998a-dc662f796f75.png))
 ## Summary
 The Aquafur senses low water levels in your pet's bowl and automatically triggers a valve to open, refilling their hydration station in a matter of seconds. The Aquafur works whether anyone is home or not and sends a notification straight to your smartphone, alerting you of your pet's drinking habits. Keep an eye on your pet all while keeping them happy and hydrated with the Aquafur. 
 ***
