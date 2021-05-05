@@ -30,10 +30,12 @@ The Aquafur senses low water levels in your pet's bowl and automatically trigger
 6. Connect the valve to the circuit via the white and red jumper cables. 
 ![](https://user-images.githubusercontent.com/83724898/117204999-06d65280-adbf-11eb-8bee-f6652c4eee71.png)
 
-> Circuitry  
+> Circuitry 
+ 
 ![](https://user-images.githubusercontent.com/83724898/117203782-73505200-adbd-11eb-8ba0-ca95a06ea24c.png)
 
 > Code
+
 ![](https://user-images.githubusercontent.com/83724898/117206219-93cddb80-adc0-11eb-8746-4eab4932fbc8.png)
 ![](https://user-images.githubusercontent.com/83724898/117206548-ffb04400-adc0-11eb-84ce-29bbab206bee.png)
 ![](https://user-images.githubusercontent.com/83724898/117206641-19518b80-adc1-11eb-8f7a-915fece89698.png)
