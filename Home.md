@@ -45,8 +45,11 @@ The Aquafur senses low water levels in your pet's bowl and automatically trigger
 ## Testing
 
 ### Procedures
+A multimeter was used to test to ensure that the correct voltages were entering each component. Ultimately the multimeter was used to ensure that 24 V were going into the irrigation valve. To test the application, the MIT App inventor app was used on a Samsung device. After each line of code was added the app was ran using the software t ensure that it was working properly. Alot of troubleshooting was done at this stage to 
+get connection to the BlueSmirf. Make sure you use a Samsung device, as the BlueSmirf does not connect to iPhones. 
 
 ### Results
+ The system was tested a different water bowl levels. First it was tested to see if it would fill up when the float sensor was closed. This proved to be successful. Then it was tested to see if it stopped flowing when the water level rose and the sensor was open. This also proved to be successful. To attempt to get better flow it was tetsed to see if more water in the tank allowed for more water to flow through the valve. This test was unsuccessful because the water flow did not increase with added water in the tank. The app was continuously tested to see if it was successful. Unfortunately due to poor connection with the blueSmirf and other unknown circumstances the app was not successful. It is believed that the code would work but it was impossible to test it with the state of the bluetooth connection. 
 
 ### Discussion
-
+The system has many restrictions. It must be connected to a 24V power source to supply enough power to the irrigation valve. The bluetooth connection was very spotty. If this project is recreated we recommend that a better bluetooth device is used. Another limitation is that with the valve that was used the water comes out very slowly. This would not be good practice in a household with a large dog that drink water quickly. This design would be more suited for a cat.
