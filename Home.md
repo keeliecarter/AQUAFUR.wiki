@@ -1,7 +1,8 @@
 # AQUAFUR
 ![](https://user-images.githubusercontent.com/83724898/117202883-5c5d3000-adbc-11eb-998a-dc662f796f75.png)
 ## Summary
-The Aquafur senses low water levels in your pet's bowl and automatically triggers a valve to open, refilling their hydration station in a matter of seconds. The Aquafur works whether anyone is home or not and sends a notification straight to your smartphone, alerting you of your pet's drinking habits. Keep an eye on your pet all while keeping them happy and hydrated with the Aquafur. 
+Our idea with the Aquafur was to create a product that would automatically refill your pet's water bowl seamlessly, while everyone is away at work and alert the owner of the pet's drinking habits to key them in on their dogs health. The Aquafur was also intended to send a text message to the owner, altering them of every time the valve was opened, and the bowl was filled. Although we did get the automatic refilling capabilities to work reliably, the Bluetooth component of this project (that sent the notification) was completely unreliable. 
+
 ***
 
 ## Design
@@ -12,12 +13,11 @@ The Aquafur senses low water levels in your pet's bowl and automatically trigger
 * Orbit 1-in Plastic Electric Inline Irrigation Valve
 * Arduino RedBoard
 * Breadboard
-* 330 ohm resistor
 * 1k ohm resistor
 * NPN Transistor
 * DPDT Relay 1A/125V AC (2A/30V DC)
 * 24 V Power Supply
-* G12 Slave
+* BlueSmirf Bluetooth Component
 * Sealant 
 
 ### Assembly 
